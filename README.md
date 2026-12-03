@@ -25,8 +25,8 @@ This course introduces Python programming for data science, beginning with funda
 | 01 - Scalar Types and Control Flow | Python data types, operators, and conditional statements. | [View Module](03-Completed/01-Scalar_Types_and_Control_Flow/) |
 | 02 - Strings and Text | String manipulation, slicing, methods, and formatting. | [View Module](03-Completed/02-Strings_and_Text/) |
 | 03 - Python Containers | Lists, tuples, dictionaries, nested containers, and JSON. | [View Module](03-Completed/03-Python_Containers/) |
-| 03b - Containers to Functions | Problem-solving patterns and function development. | Pending |
-| 04 - More Functions and Loops | Functions, loops, file handling, and exception handling. | Pending |
+| 03b - Containers to Functions | Problem-solving patterns and function development. | [View Module](03-Completed/03b-Containers_to_Functions/) |
+| 04 - More Functions and Loops | Functions, loops, file handling, and exception handling. | [View Module](03-Completed/04-More_Functions_and_Loops/) |
 | 05 - Foundations | Jupyter notebooks, NumPy, Markdown, and plotting fundamentals. | Pending |
 | 06 - Working with Data | Pandas, data cleaning, filtering, sorting, and grouping. | Pending |
 | 07 - Describing Data | Summary statistics, outliers, and correlation. | Pending |

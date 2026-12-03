@@ -1,44 +1,64 @@
-# 📂 Module 04: More Functions & Loops
+# Module 04: More Functions and Loops
 
-Module 03b covered the core ideas: containers, the loop patterns, `def` / `return`, and pipelines. This module adds the tools that are still missing, and each one comes with the problem it solves:
+## Module Overview
 
-- **Function extras:** default values, keyword arguments, returning a tuple, and scope
-- **`while` loops:** for when you know *when to stop* but not *how many times*
-- **Files:** reading real data from disk into the same pipelines you already know how to build
+This module expanded on Python functions, loops, and data
+processing. It introduced default parameters, keyword arguments,
+tuple returns, variable scope, while loops, and file handling.
 
----
+The module also focused on applying previous programming
+concepts to read, process, and write data using pipelines.
 
-## 🔗 Assignments
+## Completed Assignments
 
 | Notebook | Description |
 |----------|-------------|
-| [01-Function_Extras.ipynb](01-Function_Extras.ipynb) | Default parameter values, keyword arguments (like `sorted(..., reverse=True)`, and later Pandas' `ascending=False`), returning several values as a tuple, and local vs. global scope. |
-| [02-While_Loops.ipynb](02-While_Loops.ipynb) | `while` loops (start / condition / update), infinite loops and how to stop them, choosing `for` vs. `while`, `break`, `continue`, and sentinel values. |
-| [03-Looping_Over_Files.ipynb](03-Looping_Over_Files.ipynb) | `with open(...)`, looping over lines with `.strip()` / `.split()`, skipping messy lines, turning a file into a list of dictionaries, and `try` / `except FileNotFoundError`. |
+| [01-Function_Extras.ipynb](01-Function_Extras.ipynb) | Default parameters, keyword arguments, tuple returns, and local vs. global scope. |
+| [02-While_Loops.ipynb](02-While_Loops.ipynb) | While loops, loop conditions, infinite loops, break, and continue. |
+| [03-Looping_Over_Files.ipynb](03-Looping_Over_Files.ipynb) | Reading and writing files, cleaning data, and exception handling. |
 
-Each notebook ends with an optional **🔥 Challenge** section. Skipping it won't hurt you later in the course.
+## What I Learned
 
----
+- How to use default parameter values and keyword arguments.
+- How to return and unpack multiple values using tuples.
+- The difference between local and global scope.
+- When to use for loops instead of while loops.
+- How to identify and prevent infinite loops.
+- How to control loops using break and continue.
+- How to read and write text files using with open().
+- How to clean file data using strip() and split().
+- How to convert file data into a list of dictionaries.
+- How to handle errors using try and except.
+- How to build pipelines that process data from files.
 
-## 🧠 Learning Goals
+## Personal Reflection
 
-- Give parameters default values, and call functions with keyword arguments
-- Return multiple values as a tuple and unpack them
-- Explain local vs. global scope; pass data in through parameters and out through `return`
-- Choose `for` vs. `while`, and write a `while` loop that is guaranteed to stop
-- Use `break` and `continue` to control a loop
-- Read a text file line by line and turn it into a list of dictionaries
-- Handle a missing file with `try` / `except`
+Having previous programming experience with C++, I was
+already familiar with functions, loops, and file handling.
+However, this module helped me understand how Python
+approaches these concepts differently.
 
----
+The file handling exercises helped me practice processing
+data from external files, filtering information, handling
+invalid values, and writing results to a new file.
+I also gained more experience connecting functions into
+reusable data processing pipelines.
 
-## 📚 Also in this module
+## Additional Completed Work
 
-- [glossary.md](glossary.md) — key terms
-- [quiz.md](quiz.md) — 16-question self-check with an answer key
-- [worksheet.md](worksheet.md) — paper tracing and reflection prompts
+- [Quiz](quiz.md)
+- [Worksheet](worksheet.md)
+- [Grades Data File](grades.txt)
+- [Honor Roll Output](honor_roll.txt)
+- Optional notebook challenges
 
-**Before this:** [03b-Containers_to_Functions](../03b-Containers_to_Functions/README.md)  
-**After this:** [05-Foundations](../05-Foundations/README.md)
+## Skills Practiced
 
-> The previous `04-Functions` and `05-Loops_and_Iteration` modules are archived in [04-Resources/Archive](../../04-Resources/Archive/). `*args` / `**kwargs`, type-based behavior, `enumerate()` / `zip()`, and nested loops are all still there if you want extra reading.
+- Python functions
+- Default parameters and keyword arguments
+- Variable scope
+- While loops
+- File handling
+- Exception handling
+- Data cleaning and filtering
+- Data processing pipelines

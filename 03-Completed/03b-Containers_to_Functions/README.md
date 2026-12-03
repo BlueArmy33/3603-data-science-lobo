@@ -1,73 +1,58 @@
-# 📂 Module 03b: Containers → Functions
+# Module 03b: Containers to Functions
 
-This module is a bridge between **Python Containers** and **Functions**. It goes back over lists, tuples, dictionaries, and sets, slowly and one problem at a time. Then it shows why functions exist and has you use them to process those containers.
+## Module Overview
 
-The goal isn't *"know lists, dictionaries, sets, tuples, and functions."* It's this:
+This module focused on using Python containers and functions
+to organize, process, and transform data. It introduced
+different programming patterns, function contracts, debugging,
+testing, and connecting functions into data pipelines.
 
-> **Take a problem, decide how to store its data, break the work into functions, and pass data between those functions.**
-
----
-
-## 🔗 Assignments
+## Completed Assignments
 
 | Notebook | Description |
 |----------|-------------|
-| [01-Too_Many_Variables.ipynb](01-Too_Many_Variables.ipynb) | Why lists exist, indexing and `len()` by prediction, tracing a `for` loop by hand, and the three core patterns: **Accumulate**, **Count**, **Filter**. |
-| [02-Pick_Your_Container.ipynb](02-Pick_Your_Container.ipynb) | List, tuple, dictionary, and set, each introduced as the fix for a problem. Includes the *Pick Your Weapon* activity and taking nested expressions like `students[1]["grade"]` apart step by step. |
-| [03-Why_Functions.ipynb](03-Why_Functions.ipynb) | From copy/paste to `def`. Defining vs. calling, parameter vs. argument, "a call becomes its return value," and **`print()` vs. `return`**. |
-| [04-Mystery_Functions.ipynb](04-Mystery_Functions.ipynb) | Read before you write: Predict → Trace → Run → Explain → Modify. One function turned into many variations, a Broken Function Clinic, and Mutation Detective. |
-| [05-Containers_Meet_Functions.ipynb](05-Containers_Meet_Functions.ipynb) | Write the contract first. Rebuild `sum`/`len`/`min`/`max` yourself, then build a toolkit of functions that turn a list into a number, a bool, a list, or a dictionary. Test design. |
-| [06-Pipelines.ipynb](06-Pipelines.ipynb) | Refactor a blob into small functions and connect them into a pipeline. Includes a pipeline over a list of dictionaries and a team pipeline activity. |
+| [01-Too_Many_Variables.ipynb](01-Too_Many_Variables.ipynb) | Working with lists and common programming patterns. |
+| [02-Pick_Your_Container.ipynb](02-Pick_Your_Container.ipynb) | Choosing between lists, tuples, dictionaries, and sets. |
+| [03-Why_Functions.ipynb](03-Why_Functions.ipynb) | Defining functions, parameters, arguments, and return values. |
+| [04-Mystery_Functions.ipynb](04-Mystery_Functions.ipynb) | Tracing functions, debugging, and understanding mutation. |
+| [05-Containers_Meet_Functions.ipynb](05-Containers_Meet_Functions.ipynb) | Building reusable functions and designing test cases. |
+| [06-Pipelines.ipynb](06-Pipelines.ipynb) | Connecting functions into data processing pipelines. |
 
-Each notebook ends with an optional **🔥 Challenge** section. Skipping it won't hurt you later in the course.
+## What I Learned
 
----
+- How to choose the appropriate container for different types of data.
+- How to access information in nested lists and dictionaries.
+- How to use Accumulate, Count, Filter, and Best So Far patterns.
+- The difference between parameters and arguments.
+- The difference between print() and return.
+- How to identify and fix common function errors.
+- How to write function contracts and test cases.
+- How to connect multiple functions into a pipeline.
 
-## 🔁 How These Notebooks Work
+## Personal Reflection
 
-Most examples follow the same routine:
+Having previous experience with C++, I was already familiar
+with some programming concepts introduced in this module.
+However, working with Python containers helped me understand
+different ways to organize and process data.
 
-```text
-Predict → Trace → Run → Explain → Modify → Write
-```
+The pipeline exercises helped me practice breaking larger
+problems into smaller, reusable functions. I also gained
+more practice with debugging, tracing code, and testing
+different inputs.
 
-When you see **✍️ My prediction**, write your guess **before** running the next cell. A wrong prediction is fine. Skipping the prediction is the only way to get nothing out of it.
+## Additional Completed Work
 
----
+- [Quiz](quiz.md)
+- [Worksheet](worksheet.md)
+- Optional notebook challenges
 
-## 🧭 The Mantra
+## Skills Practiced
 
-```text
-Where is my data?
-What shape is my data?
-What needs to happen to it?
-Can that operation become a function?
-What goes in?
-What comes out?
-```
-
----
-
-## 🧠 Learning Goals
-
-- Explain *why* containers and functions exist, not just how to type them
-- Choose list / tuple / dictionary / set for a scenario and defend the choice
-- Evaluate nested expressions one step at a time
-- Recognize and write the Accumulate, Count, Filter, and Best So Far patterns
-- Define and call functions; use *parameter*, *argument*, and *return value* correctly
-- Explain `print()` vs. `return` and why `None` shows up when you get it wrong
-- Write a function's contract (in / out / does) before its code
-- Write functions that turn containers into numbers, bools, lists, and dictionaries
-- Predict which operations change a list and which build a new one
-- Break a long block of code into functions and connect them into a pipeline
-
----
-
-## 📚 Also in this module
-
-- [glossary.md](glossary.md) — key terms
-- [quiz.md](quiz.md) — 24-question self-check with an answer key
-- [worksheet.md](worksheet.md) — paper tracing and reflection prompts
-
-**Before this:** [03-Python_Containers](../03-Python_Containers/README.md)  
-**After this:** [04-More_Functions_and_Loops](../04-More_Functions_and_Loops/README.md) (default and keyword arguments, scope, `while` loops, reading files)
+- Python containers
+- Function development
+- Problem-solving
+- Code tracing and debugging
+- Function contracts
+- Test case design
+- Data processing pipelines
