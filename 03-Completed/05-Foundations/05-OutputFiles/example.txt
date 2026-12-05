@@ -1,0 +1,3 @@
+Hello, Jupyter!
+This is a text file. 🐍
+May the odds be ever in your favor!

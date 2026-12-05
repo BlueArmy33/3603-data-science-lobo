@@ -27,7 +27,7 @@ This course introduces Python programming for data science, beginning with funda
 | 03 - Python Containers | Lists, tuples, dictionaries, nested containers, and JSON. | [View Module](03-Completed/03-Python_Containers/) |
 | 03b - Containers to Functions | Problem-solving patterns and function development. | [View Module](03-Completed/03b-Containers_to_Functions/) |
 | 04 - More Functions and Loops | Functions, loops, file handling, and exception handling. | [View Module](03-Completed/04-More_Functions_and_Loops/) |
-| 05 - Foundations | Jupyter notebooks, NumPy, Markdown, and plotting fundamentals. | Pending |
+| 05 - Foundations | Jupyter notebooks, Markdown, file handling, NumPy, Pandas, plotting, and performance measurement. | [View Module](03-Completed/05-Foundations/) |
 | 06 - Working with Data | Pandas, data cleaning, filtering, sorting, and grouping. | Pending |
 | 07 - Describing Data | Summary statistics, outliers, and correlation. | Pending |
 | 08 - Visualizing Data | Data visualization using Matplotlib and Seaborn. | Pending |
